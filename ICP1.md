@@ -29,17 +29,18 @@ Sample input:
 #### Python code
 ```python
 # Question2-1
-inpt = input("Please enter your input: ") 
+inpt = input("Please enter your input: ")
 print(inpt[::-1])
 ```
 ### 2.2 Take two numbers from user and perform arithmetic operations on them.
 #### Python code
 ```python
-# Question2-2 
-print('Provide two integer A and B, get sum of them') 
-A1 = int(input('enter the first integer: ')) 
+# Question2-2
+print('Provide two integer A and B, get sum of them')
+A1 = int(input('enter the first integer: '))
 B1 = int(input('enter the second integer: '))
- sum1 = A1 + B1 print("The sum of ", A1, "and ", B1, "is", sum1) 
+sum1 = A1 + B1
+print("The sum of ", A1, "and ", B1, "is", sum1)
 ```
 ## 3. Write a program that accepts a sentence and prints the number of letters, words and digits in Sentence.
 ```
@@ -50,15 +51,15 @@ B1 = int(input('enter the second integer: '))
 ```
 #### Python Code
 ```python
-# Question3 
-user_inpt = input("Please enter your input: ")  
+# Question3
+user_inpt = input("Please enter your input: ")
 
-numbers = sum(c.isdigit() for c in user_inpt) 
-letters = sum(c.isalpha() for c in user_inpt) 
+numbers = sum(c.isdigit() for c in user_inpt)
+letters = sum(c.isalpha() for c in user_inpt)
 words = sum(c.isspace() for c in user_inpt) + 1
 
-  print("The number of letters is:", letters) 
-print("The number of words is:", words) 
+print("The number of letters is:", letters)
+print("The number of words is:", words)
 print("The number of digits is:", numbers)
 ```
 ## Results of the questions
