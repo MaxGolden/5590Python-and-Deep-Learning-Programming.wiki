@@ -5,7 +5,7 @@ Name: Hongkun Jin / StudentID 16220459 / ClassID: 14
 ---
 ## Python_Lesson1: Loops, List, Tuples, Functions in python
 
-* Code Link: [ICP2_Code](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/ICP2/Source/)
+* Code Link: [ICP2_Code](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/tree/master/ICP2/Source)
 
 * YouTube Link: None
 
