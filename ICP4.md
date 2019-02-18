@@ -13,7 +13,7 @@ d. Advanced concept related to machine learning algorithm like overfitting, unde
 
 * Code Link:  🔗  [ICP4_Code](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/tree/master/ICP4/Source)
 
-* YouTube Link: None <br><br>
+* YouTube Link: https://youtu.be/TRPGutDweH8<br><br>
 
 
 ## 1. Implementing Naïve Bayes method using scikit-learn library<br>
