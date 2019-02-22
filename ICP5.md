@@ -6,7 +6,7 @@ Name: Hongkun Jin / StudentID 16220459 / ClassID: 14
 ## Python_Lesson5: Python Programming:
 Lesson Overview:<br>
 In this lesson we will introduce classification.<br>
-a. Clustering
+a. Clustering<br>
 b. Classification algorithm<br>
 c. Scikit learn<br>
 d. Advanced concept related to machine learning algorithm like overfitting, underfitting, cross validation, evaluation for clustering methods<br>
@@ -30,7 +30,7 @@ d. Advanced concept related to machine learning algorithm like overfitting, unde
 
 ```
 
-![1](httpspng)
+![1](httpspngs)
 
 
 ## 2.Apply K means clustering in this data set <br>https://umkc.box.com/s/dwcekwn5hrwzvkxwk3e3e3sl11bw2gdu
