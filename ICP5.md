@@ -13,7 +13,7 @@ c. Scikit learn<br>
 d. Advanced concept related to machine learning algorithm like overfitting, underfitting, cross validation, evaluation for clustering methods<br>
 
 
-* Code Link:  🔗  [ICP5_Code](https://gi)
+* Code Link:  🔗  [ICP5_Code](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/tree/master/ICP5/Source)
 
 * YouTube Link:
 
