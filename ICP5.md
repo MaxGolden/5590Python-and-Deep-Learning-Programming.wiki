@@ -82,7 +82,7 @@ for n_clusters in range_n_clusters:
 #### The result:
 
 ![2](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/ICP5/Documentation/Screenshot/sili_score.png)
-#### For , we know The silhouette value is a measure of how similar an object is to its own cluster (cohesion) compared to other clusters (separation). The silhouette ranges from −1 to +1, where a high value indicates that the object is well matched to its own cluster and poorly matched to neighboring clusters.<br>From the screenshot of the result, the highest value is `0.249` when the cluster is 3.
+#### For silhouette score, we know The silhouette value is a measure of how similar an object is to its own cluster (cohesion) compared to other clusters (separation). The silhouette ranges from −1 to +1, where a high value indicates that the object is well matched to its own cluster and poorly matched to neighboring clusters.<br>From the screenshot of the result, the highest value is `0.249` when the cluster is 3.
 
 ## 4. Bonus point<br>
 > In the provided code, we filled the null values in the Age column with the mean of all the ages. <br>Do you think this is the best thing to do, if not, implement your idea for filling the null values in a better approach
