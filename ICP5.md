@@ -20,7 +20,7 @@ d. Advanced concept related to machine learning algorithm like overfitting, unde
 
 ## 1. Find the correlation between Survived (target column) and Sex column. Do you think we should keep it?<br>
 
-### 1) Use
+### 1) Correlation:
 ```python
 Sex_corr = train_df[["Sex", "Survived"]].groupby(['Sex'], as_index=False).mean().sort_values(by='Survived', ascending=False)
 ```
