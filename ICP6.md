@@ -34,9 +34,11 @@ b. Regression Techniques<br>
 ![1](httumentation/icp4_1.1.png)
 
 
-## 2. Create Ridge linear regression for the dataset at the source code <br>
-> Evaluate the model and then compare with the Linear Regression in the class.<br>
-> https://umkc.box.com/s/dtqud5vqttj2zsk6yd618yjds9zvxq6c <br>
+## 2. Create Multiple Regression for the dataset at the source code <br>
+> Evaluate the model using RMSE and R2 score..<br>
+> https://umkc.box.com/s/2da27yz1gc1txm8x3o7z88btw4jvz6sz <br>
+> ** You need to convert the categorical feature to the numeric using the provided code in the slide <br>
+> ** You need to do the same with the Null values (missing data) in the data set <br>
 
 ### 1) 123
 #### 123
