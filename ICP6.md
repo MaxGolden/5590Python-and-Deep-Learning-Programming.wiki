@@ -17,13 +17,7 @@ b. Regression Techniques<br>
 
 * YouTube Link:  <br><br>
 
-
-## 1. Implementing Naïve Bayes method using scikit-learn library<br>
-> Use iris dataset available in https://umkc.box.com/s/pm3cebmhxpnczi6h87k2lwwiwdvtxyk8<br>
-> Use cross validation to create training and testing part <br>
-> Evaluate the model on testing part<br>
-
-### 1) Delete all the anomaly data for the GarageArea field(for the same data set in the use case: House Prices).<br>
+## 1. Delete all the anomaly data for the GarageArea field(for the same data set in the use case: House Prices).<br>
 >  for this task you need to plot GaurageArea field and SalePrice in scatter plot, then check which numbers are anomaly. 
 
 ```python
