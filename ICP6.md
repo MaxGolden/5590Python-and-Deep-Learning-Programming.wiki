@@ -114,11 +114,10 @@ Summary                            0
 dataset = dataset[pd.notnull(dataset['Precip_Type'])]
 ```
 
-
 ### 4) Create multipleRegression model
 
 ```python
-dataset = dataset.drop(['Pressure_(millibars)', 'enc_Precip_Type', 'Loud_Cover'], axis=1)
+dataset = dataset.drop(['Pressure_(millibars)', 'enc_Summary', 'Loud_Cover'], axis=1)
 # build a linear regression model
 dataset = dataset.select_dtypes(include=[np.number])
 dataset = dataset.rename(columns=lambda x: x.replace('Temperature_(C)', 'Temperature'))
@@ -156,7 +155,7 @@ Loud_Cover                     NaN
 Name: Temperature_(C), dtype: float64
 ```
 
-#### Based on the correlations above, the features I used are `Daily_Summary`, `Visibility_(km)`, `Summary`, `Wind_Bearing_(degrees)`, `Wind_Speed_(km/h)`.<br> Then I added the `Humidity` to improve the performance for the model. Six features, totally.
+#### Based on the correlations above, the features I used are `Daily_Summary`, `Visibility_(km)`, `Precip_Type`, `Wind_Bearing_(degrees)`, `Wind_Speed_(km/h)`.<br> Then I added the `Humidity` to improve the performance for the model. Six features, totally.
 
 ### 5) Performance
 
