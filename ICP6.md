@@ -3,7 +3,7 @@
 Name: Hongkun Jin / StudentID 16220459 / ClassID: 14
 
 ---
-## Python_Lesson4: Python Programming:
+## Python_Lesson6: Python Programming:
 Lesson Overview:<br>
 In this lesson, we will focus on regression and clustering techniques.<br>
 a. Exploratory Data Analysis<br>
@@ -109,28 +109,11 @@ Apparent_Temperature_(C)           0
 Temperature_(C)                    0
 Summary                            0
 ```
-#### Only the column `Precip_Type` has the `NAN` value, but the when I caaculate the correlation like this:<br>Code:
+#### Only the column `Precip_Type` has the `NAN` value, and I decided to delete these rows with nan value. code:<br>Code:
 ```python
-numeric_features = dataset.select_dtypes(include=[np.number])
-corr = numeric_features.corr()
-print(corr['Temperature_(C)'].sort_values(ascending=False)[:5], '\n')
-print(corr['Temperature_(C)'].sort_values(ascending=False)[-5:])
+dataset = dataset[pd.notnull(dataset['Precip_Type'])]
 ```
-#### And the result:
-```python
-Temperature_(C)           1.000000
-enc_Daily_Summary         0.438879
-Visibility_(km)           0.392847
-enc_Summary               0.146658
-Wind_Bearing_(degrees)    0.029988
 
-Wind_Speed_(km/h)       0.008957
-Pressure_(millibars)   -0.005447
-enc_Precip_Type        -0.542245
-Humidity               -0.632255
-Loud_Cover                   NaN
-```
-#### Based on the correlation form, the `enc_Precip_Type` (tansformed by `Precip_Type`) should be droped. So, do not need to solve the Null value problem for this dataset.
 
 ### 4) Create multipleRegression model
 
@@ -151,7 +134,29 @@ lr1 = linear_model.LinearRegression()
 model = lr1.fit(X_train, y_train)
 ```
 
-#### The features I used are `Daily_Summary`, `Visibility_(km)`, `Summary`, `Wind_Bearing_(degrees)`, `Wind_Speed_(km/h)`.<br> Then I added the `Humidity` to improve the performance for the model. Six features, totally.
+#### Correlation:
+
+```python
+Temperature_(C)           1.000000
+enc_Daily_Summary         0.439386
+Visibility_(km)           0.393719
+enc_Summary               0.145821
+Wind_Bearing_(degrees)    0.029937
+Wind_Speed_(km/h)         0.008304
+Pressure_(millibars)     -0.005253
+Name: Temperature_(C), dtype: float64 
+
+enc_Summary               0.145821
+Wind_Bearing_(degrees)    0.029937
+Wind_Speed_(km/h)         0.008304
+Pressure_(millibars)     -0.005253
+enc_Precip_Type          -0.563503
+Humidity                 -0.632148
+Loud_Cover                     NaN
+Name: Temperature_(C), dtype: float64
+```
+
+#### Based on the correlations above, the features I used are `Daily_Summary`, `Visibility_(km)`, `Summary`, `Wind_Bearing_(degrees)`, `Wind_Speed_(km/h)`.<br> Then I added the `Humidity` to improve the performance for the model. Six features, totally.
 
 ### 5) Performance
 
@@ -162,8 +167,8 @@ from sklearn.metrics import mean_squared_error
 print('rmse: ', mean_squared_error(y_test, prediction))
 ```
 #### And the result: <br><br>
-`r2 is:  0.3513926662156439`<br>
-`rmse:  0.38813094107580287`<br>
+`r2 is:  0.35519032196463607`<br>
+`rmse:  0.3859252666258212`<br>
 
 
 #### The plots for prediction situation.
