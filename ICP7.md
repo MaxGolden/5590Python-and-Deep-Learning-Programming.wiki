@@ -201,7 +201,7 @@ Change the code to:
 ```python
 tfidf_Vect = TfidfVectorizer(ngram_range=(1, 2))
 ```
-And the output is:
+And the output is:<br>
 
 ![2](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/ICP7/Documentation/b.png)
 
@@ -212,7 +212,7 @@ Code change:
 ```python
 tfidf_Vect = TfidfVectorizer(stop_words='english')
 ```
-And the output:
+And the output:<br>
 ![3](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/ICP7/Documentation/c.png)
 
 * Interestingly, the accuracy of MultinomialNB is increased a little, the accuracy of KNN is decreased though.
