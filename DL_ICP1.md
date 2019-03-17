@@ -8,7 +8,7 @@ Lesson Overview:<br>
 In this lesson, we are going to have an introduction to Deep Learning programming on Keras. Before to that, we will introduce some of the applications of the Deep Learning in the area of vision and NLP. <br>
 Use Case Description: Predicting the diabetes disease <br>
 Programming elements:Keras Basics <br>
-* Code Link:  🔗  [Deep Learning ICP1 Code](he)
+* Code Link:  🔗  [Deep Learning ICP1 Code](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/tree/master/DL_ICP1/Source)
 
 * YouTube Link:  <br><br>
 
