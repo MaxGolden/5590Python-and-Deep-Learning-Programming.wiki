@@ -1,4 +1,4 @@
-# Welcome to Hongkun Jin & Josiah Conely Wiki <b>Deep Learning ICP1<b> page
+# Welcome to Hongkun Jin & Josiah Conely Wiki <b>Deep Learning ICP2<b> page
 
 Name: Hongkun Jin / StudentID 16220459 / ClassID: 14
 Name: Josiah Conely / ClassID: 09
@@ -8,7 +8,7 @@ Lesson Overview:<br>
 In this lesson, we are going to discuss Neural Network, Backpropagation, Activation Function, Linear Regression, Cost/Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate. <br>
 Use Case Description: Image Classification on hand written digits <br><br>
 
-* Code Link:  🔗  [Deep Learning ICP1 Code](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/tree/master/DL_ICP2/Source)
+* Code Link:  🔗  [Deep Learning ICP2 Code](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/tree/master/DL_ICP2/Source)
 
 * YouTube Link:  <br><br>
 
