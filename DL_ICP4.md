@@ -6,7 +6,7 @@ Name: Josiah Conely / ClassID: 09
 ## DeepLearning_Lesson4: Image Classification with CNN <br>
 Lesson Overview: In this lesson, we are going to discuss Image classification with CNN.<br>
 
-* Code Link:  🔗  [Deep Learning ICP4 Code](httpL_ICP2/Source)
+* Code Link:  🔗  [Deep Learning ICP4 Code](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/tree/master/DL_ICP4/Source)
 
 * YouTube Link:  <br><br>
 
@@ -29,17 +29,17 @@ Process finished with exit code 0
 ```
 * the result of the original model from source code:
 
-![1](Hhtppsadas//)
+![1](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/DL_ICP4/Documentation/epch25_DL3.png)
 
 #### So, we can see that the new model has a higher performance than the model from the source code.
 
 ### I also drew the plots of loss and accuracy of these two models for comparison.
 
-![2](Hhtppsadas//)
+![2](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/DL_ICP4/Documentation/acc_compare.png)
 
 <br>
 
-![3](Hhtppsadas//)
+![3](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/DL_ICP4/Documentation/loss_compare.png)
 
 
 #### From the images above, which also showed the new model has better performance and lower loss and higher accuracy.
@@ -59,9 +59,9 @@ hist = model.fit(X_train, y_train,
 
 * Screenshots of the model tensorboard
 
-![4](Hhtppsadas//)
+![4](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/DL_ICP4/Documentation/acc_loss.png)
 <br>
-![5](Hhtppsadas//)
+![5](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/DL_ICP4/Documentation/val_acc_loss.png)
 
 
 ## 3. predict the first 4 images of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not <br>
@@ -75,7 +75,7 @@ print(y_test[0:4])
 
 * result
 
-![6](Hhtppsadas//)
+![6](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/DL_ICP4/Documentation/vectors.png)
 
 
 ##### From the result, we can see that the model predict 3 of 4 correctly, only the second one is the wrong prediction. Cause we only have almost 80 percent accuracy, not 100%.
