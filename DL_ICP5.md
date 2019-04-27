@@ -1,4 +1,4 @@
-# Welcome to Hongkun Jin & Josiah Conely Wiki <b>Deep Learning ICP5<b> page
+# Welcome to Hongkun Jin Wiki <b>Deep Learning ICP5<b> page
 
 Name: Hongkun Jin / StudentID 16220459 / ClassID: 14
 Name: Josiah Conely / ClassID: 09
@@ -6,7 +6,7 @@ Name: Josiah Conely / ClassID: 09
 ## DeepLearning_Lesson5: LSTM <br>
 Lesson Overview: In this lesson, we are going to discuss types of ANNs and Recurrent Neural Network.<br>
 
-* Code Link:  🔗  [Deep Learning ICP4 Code](httpsrning-Programming/tree/master/DL_ICP4/Source)
+* Code Link:  🔗  [Deep Learning ICP4 Code](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/tree/master/DL_ICP5/Source)
 
 * YouTube Link:  <br><br>
 
@@ -101,7 +101,7 @@ print("Best: %f using %s" % (grid_result.best_score_, grid_result.best_params_))
 ```
 ##### It took loog time to train the model, and result like this:
 
-![1](asdasdasd)
+![1](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/DL_ICP5/Documentation/dlICP5_q2.png)
 
 ##### The best option was `batch_size: 64` and `epochs: 2`, and the acc was 84.7%.
 
@@ -127,7 +127,7 @@ X = pad_sequences(X)
 ```
 
 ##### And the result:
-![2](dasdasd)
+![2](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/DL_ICP5/Documentation/dlICP5_q3.png)
 
 ##### And the loss was 0.0904, acc was 0.9815, pretty good.
 
@@ -149,7 +149,7 @@ hist = model.fit(X_train, Y_train,
 * Type `tensorboard --logdir=<log_path>` into the terminal
 
 ##### Result screenshot:
-![3](asdasda)
+![3](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/blob/master/DL_ICP5/Documentation/acc_loss_bonus.png)
 
 
 ### References
