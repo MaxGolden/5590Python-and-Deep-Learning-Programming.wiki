@@ -3,7 +3,7 @@
 Name: Hongkun Jin / StudentID 16220459 / ClassID: 14
 Name: Josiah Conely / ClassID: 09
 ---
-## DeepLearning_Lesson6: LSTM <br>
+## DeepLearning_Lesson6: Autoencoders <br>
 Lesson Overview: In this lesson, we are going to discuss types and applications of Autoencoder. <br>
 
 * Code Link:  🔗  [Deep Learning ICP5 Code](https://github.com/MaxGolden/5590Python-and-Deep-Learning-Programming/tree/master/DL_ICP6/Source)
